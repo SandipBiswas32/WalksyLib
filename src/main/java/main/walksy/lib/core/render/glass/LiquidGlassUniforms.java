@@ -31,7 +31,7 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 public final class LiquidGlassUniforms {
-    public static final int MAX_WIDGETS = 64;
+    public static final int MAX_WIDGETS = 56;
     public static final int MAX_BLUR_LEVELS = 5;
     private static final long START_NANOS = System.nanoTime();
     private static final float NANOS_PER_SECOND = 1.0E9f;

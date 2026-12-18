@@ -69,7 +69,7 @@ layout(std140) uniform CustomUniforms {
     vec4 InlineBlur;
 };
 
-#define MAX_WIDGETS 64
+#define MAX_WIDGETS 56
 #define WL_WIDGETINFO_ARRAYS LayerRanges[24]; vec4 Rects[MAX_WIDGETS]; vec4 Rads[MAX_WIDGETS]; vec4 Tints[MAX_WIDGETS]; vec4 Optics0[MAX_WIDGETS]; vec4 Optics1[MAX_WIDGETS]; vec4 Optics2[MAX_WIDGETS]; vec4 Smoothings[MAX_WIDGETS]; vec4 ScissorRects[MAX_WIDGETS]; vec4 Shadow0[MAX_WIDGETS]; vec4 ShadowColor[MAX_WIDGETS]; vec4 Extra0[MAX_WIDGETS]; vec4 Extra1[MAX_WIDGETS]; vec4 Extra2[MAX_WIDGETS]; vec4 Extra3[MAX_WIDGETS]; vec4 Extra4[MAX_WIDGETS]; vec4 Extra5[MAX_WIDGETS]; vec4 TextTint[MAX_WIDGETS]; }; struct WidgetInfoVulkanModSize { vec4 arrays
 layout(std140) uniform WidgetInfo {
     float Count;
