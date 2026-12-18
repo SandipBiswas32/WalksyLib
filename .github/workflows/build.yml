@@ -1,13 +1,13 @@
 name: Build 1.21.11 (Mali fix)
 on:
   workflow_dispatch:
-  push:
-    branches: [mali-fix]
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: mali-fix
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
