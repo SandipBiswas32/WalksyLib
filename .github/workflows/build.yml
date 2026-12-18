@@ -1,0 +1,21 @@
+name: Build 1.21.11 (Mali fix)
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mali-fix
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - run: chmod +x gradlew
+      - run: ./gradlew -Pwalksylib.versions=1.21.11 -Pwalksylib.loaders=fabric collectJars --no-daemon --stacktrace
+      - uses: actions/upload-artifact@v4
+        with:
+          name: WalksyLib-1.21.11-mali-fix
+          path: build/libs/*.jar
